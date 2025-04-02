@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeetCode To-Do</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 300px;
+            padding: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            background-color: #ffa500;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #cf9a39;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+        input[type="checkbox"] {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <button id="saveProblem">Add Current Problem</button>
+    <table>
+        <thead>
+            <tr>
+                <th>Saved Problems</th>
+                <th>Mark as Complete</th>
+            </tr>
+        </thead>
+        <tbody id="problemList"></tbody>
+    </table>
+    <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+body {
+    width: 250px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 10px;
+}
+
+button {
+    margin: 10px 0;
+    padding: 8px;
+    background-color: #ffa500;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ff8500;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 2px 5px;
+}
