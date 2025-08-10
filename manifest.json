@@ -4,6 +4,7 @@
   "version": "1.0",
   "description": "Save LeetCode problems you want to do later, An Extension by JathinSahu.",
   "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["http://localhost:3000/*"],
   "action": {
     "default_popup": "popup.html",
     "default_icon": {

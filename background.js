@@ -1,3 +1,3 @@
 chrome.runtime.onInstalled.addListener(() => {
-    chrome.storage.local.set({ problems: [] });
+  // No local initialization; backend holds state
 });
